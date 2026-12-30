@@ -1,3 +1,7 @@
+> **Gorilla · Following a function call from prompt to evaluation**
+> Start with an API description under `data/`, inspect the call the model emits under `inference/`, then check how `eval/` judges the function and its arguments. A valid call can still choose the wrong API.
+> [Repository map](#repository-organization) · [Citation](#citation) · [Upstream Gorilla](https://github.com/ShishirPatil/gorilla)
+
 # Gorilla: Large Language Model Connected with Massive APIs [[Project Website](https://shishirpatil.github.io/gorilla/)]
 
 
