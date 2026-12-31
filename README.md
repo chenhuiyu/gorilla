@@ -1,4 +1,7 @@
-> **Gorilla · Following a function call from prompt to evaluation**
+> **Gorilla · Three ways a tool call can fail**
+>
+> Imagine a request to look up an existing order. A call that creates an order picks the wrong function. A lookup using the previous order ID picks the right function with the wrong argument. A correct lookup that times out is an execution failure. Keep those three outcomes separate when reading evaluation results.
+>
 > Start with an API description under `data/`, inspect the call the model emits under `inference/`, then check how `eval/` judges the function and its arguments. A valid call can still choose the wrong API.
 > [Repository map](#repository-organization) · [Citation](#citation) · [Upstream Gorilla](https://github.com/ShishirPatil/gorilla)
 
